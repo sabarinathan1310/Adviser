@@ -22,7 +22,7 @@ const AdviceApp =()=> {
     <div>
       <h3>{advice}</h3>
       <button onClick={getAdvice}>Get Advice</button>
-      <p>You Have read <b> {count} </b> Pieces of advice</p>
+      <p>You have read <b> {count} </b> pieces of advice.</p>
     </div>
   </div>
 }
