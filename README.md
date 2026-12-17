@@ -4,7 +4,7 @@ A simple React app that displays random pieces of advice. Select **Get Advice** 
 
 ## Live website
 
-[Open the Advice App](https://adviser-one.vercel.app/)
+[Open the Advice App](https://advissor.vercel.app/)
 
 ## Screenshot
 
